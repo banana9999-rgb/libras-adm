@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/main.js" defer type="module"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+        rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+    </style>
+    <script src="https://kit.fontawesome.com/546bb97bde.js" crossorigin="anonymous"></script>
+    <meta name="theme-color" content="#0000">
+    <title>Dicionário Libras Itapevi</title>
+</head>
+
+<body>
+    <header>
+        <div class="headerPrincipal">
+            <img src="./img/logo.png" alt="">
+
+            <button class="btn-info" id="btnInfo">
+                <i class="fa-solid fa-circle-info"></i>
+            </button>
+        </div>
+        <div class="headerPesquisa">
+            <div class="inputPesquisaWrapper vidro">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="inputPesquisa" placeholder="Pesquisar palavra..." autocomplete="off">
+            </div>
+        </div>
+    </header>
+
+    <main class="containerPalavras">
+        <div class="palavras vidro">
+            <button class="btn-adicionar">
+                <i class="fa-solid fa-plus"></i>
+                <h2>Adicionar Palavra</h2>
+            </button>
+
+            <div class="lista-palavras">
+
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
